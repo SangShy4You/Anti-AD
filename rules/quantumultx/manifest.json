@@ -39,8 +39,8 @@
           "value": "abbp1.space."
         }
       ],
-      "input_rules": 252293,
-      "output_rules": 252293,
+      "input_rules": 251657,
+      "output_rules": 251657,
       "partition_count": 6,
       "partitions": [
         {
@@ -88,20 +88,20 @@
           "first_source_line": 209559,
           "force_policy": "reject",
           "kind": "reject",
-          "last_source_line": 251955,
+          "last_source_line": 251319,
           "name": "去广告与防追踪·补充",
           "output": "ads-reject-extra.list",
           "policy_counts": {
-            "reject": 42391
+            "reject": 41755
           },
-          "rule_count": 42391,
-          "sha256": "bcb62cfabacb32b3d5e65a78c3d2c31b2fcae52477802ea7803c9dd811b5185f"
+          "rule_count": 41755,
+          "sha256": "70a5a98916d896c8af73f1e59d5e2f4223f2241ea8fc36ddd0476755838efe9c"
         },
         {
-          "first_source_line": 251958,
+          "first_source_line": 251322,
           "force_policy": null,
           "kind": "preserve",
-          "last_source_line": 252000,
+          "last_source_line": 251364,
           "name": "必要放行·微信",
           "output": "ads-allow-services.list",
           "policy_counts": {
@@ -111,10 +111,10 @@
           "sha256": "9db1e787ae695a831c15087abf3bc9544a225d27da64976e976070dab5e62007"
         },
         {
-          "first_source_line": 252003,
+          "first_source_line": 251367,
           "force_policy": "reject",
           "kind": "reject",
-          "last_source_line": 252335,
+          "last_source_line": 251699,
           "name": "去广告与防追踪·增强",
           "output": "ads-reject-supplement.list",
           "policy_counts": {
@@ -126,7 +126,7 @@
       ],
       "schema_version": 1,
       "source_body_reconstructed_exactly": true,
-      "source_sha256": "b921f76e45b19c133a464e9cff2dde7bb7d8282d6753f9a5a93ab31ada22af88"
+      "source_sha256": "96083662fe95e77752cc2af46172b30294d8c8712c74b8e0473b49a5b8f87f80"
     }
   },
   "filters": {
@@ -466,7 +466,7 @@
       "deduplication": "same kind, normalized value and identical qualifiers; first source wins",
       "disabled_sources": [],
       "domain_parent_child_compaction": false,
-      "duplicate_rules_removed": 229895,
+      "duplicate_rules_removed": 226413,
       "duplicate_samples": [
         {
           "kept_line": 10,
@@ -1270,7 +1270,7 @@
         }
       ],
       "duplicate_samples_limited_to": 100,
-      "input_rules": 482188,
+      "input_rules": 478070,
       "issues": [
         {
           "kind": "explicit-exclusion",
@@ -1519,43 +1519,43 @@
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:5379",
+          "location": "08_filter:4975",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".activate-sea.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:5380",
+          "location": "08_filter:4976",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".activate-sjc0.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:5381",
+          "location": "08_filter:4977",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".adobe-dns-2.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:5382",
+          "location": "08_filter:4978",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".adobe-dns-3.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:5383",
+          "location": "08_filter:4979",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".adobe-dns.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:5387",
+          "location": "08_filter:4983",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".practivate.adobe.com"
         }
       ],
-      "output_rules": 252293,
-      "output_sha256": "b921f76e45b19c133a464e9cff2dde7bb7d8282d6753f9a5a93ab31ada22af88",
+      "output_rules": 251657,
+      "output_sha256": "96083662fe95e77752cc2af46172b30294d8c8712c74b8e0473b49a5b8f87f80",
       "schema_version": 1,
       "sources": [
         {
@@ -1658,13 +1658,13 @@
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Lan/Lan.list"
         },
         {
-          "body_sha256": "c88e50f90b20ff1df336518079432f1a6f4c2640006147569156bf5293eb7ad9",
-          "duplicate_rules": 73689,
+          "body_sha256": "43546534d3ad688120bd252c000625e4b2a7d23a75500f7d9ac373ade7a8d97e",
+          "duplicate_rules": 72266,
           "excluded_rules": 6,
           "forced_policy": "reject",
           "id": "08_filter",
-          "input_rules": 102593,
-          "kept_rules": 28904,
+          "input_rules": 100534,
+          "kept_rules": 28268,
           "name": "广告终结者@anti-ad",
           "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt"
         },
@@ -1746,12 +1746,12 @@
           "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list"
         },
         {
-          "body_sha256": "a31570453f5bc9bd7543b5849b10a5aee80966bd247a0b7820e8f162c90242ab",
-          "duplicate_rules": 102593,
+          "body_sha256": "befebc6707be807419ff15e7e3f2794815aae6549065a1d4b9c825a885455703",
+          "duplicate_rules": 100534,
           "excluded_rules": 0,
           "forced_policy": "reject",
           "id": "antiad_current",
-          "input_rules": 102599,
+          "input_rules": 100540,
           "kept_rules": 6,
           "name": "anti-AD 当前原生QX版",
           "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt"
@@ -1782,7 +1782,7 @@
       "type_counts": {
         "host": 95662,
         "host-keyword": 168,
-        "host-suffix": 156205,
+        "host-suffix": 155569,
         "ip-asn": 1,
         "ip-cidr": 248,
         "ip6-cidr": 5,
@@ -3810,8 +3810,8 @@
       "sha256": "9db1e787ae695a831c15087abf3bc9544a225d27da64976e976070dab5e62007"
     },
     "rules/quantumultx/ads-reject-extra.list": {
-      "bytes": 1733172,
-      "sha256": "bcb62cfabacb32b3d5e65a78c3d2c31b2fcae52477802ea7803c9dd811b5185f"
+      "bytes": 1714218,
+      "sha256": "70a5a98916d896c8af73f1e59d5e2f4223f2241ea8fc36ddd0476755838efe9c"
     },
     "rules/quantumultx/ads-reject-main.list": {
       "bytes": 7628811,
@@ -3826,8 +3826,8 @@
       "sha256": "e0f71c4859d604de4513e559b773bd9ae5934d2ef4353ff74d119cd9f83f4a99"
     },
     "rules/quantumultx/ads.list": {
-      "bytes": 9389511,
-      "sha256": "b921f76e45b19c133a464e9cff2dde7bb7d8282d6753f9a5a93ab31ada22af88"
+      "bytes": 9370557,
+      "sha256": "96083662fe95e77752cc2af46172b30294d8c8712c74b8e0473b49a5b8f87f80"
     },
     "rules/quantumultx/assets/transparent.png": {
       "bytes": 68,
@@ -133076,11 +133076,11 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Lan/Lan.list"
     },
     {
-      "bytes": 2058574,
+      "bytes": 2030967,
       "id": "08_filter",
       "license": "See THIRD_PARTY_NOTICES.md and licenses/",
       "name": "广告终结者@anti-ad",
-      "sha256": "c88e50f90b20ff1df336518079432f1a6f4c2640006147569156bf5293eb7ad9",
+      "sha256": "43546534d3ad688120bd252c000625e4b2a7d23a75500f7d9ac373ade7a8d97e",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt"
     },
     {
@@ -133140,11 +133140,11 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list"
     },
     {
-      "bytes": 3905305,
+      "bytes": 3840636,
       "id": "antiad_current",
       "license": "MIT",
       "name": "anti-AD 当前原生QX版",
-      "sha256": "a31570453f5bc9bd7543b5849b10a5aee80966bd247a0b7820e8f162c90242ab",
+      "sha256": "befebc6707be807419ff15e7e3f2794815aae6549065a1d4b9c825a885455703",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt"
     },
     {
