@@ -1,5 +1,5 @@
 // Personal integration: Use immutable MIME-correct browser engines, omit two unavailable optional tags, and close the original BODY script element. Original MIT attribution retained.
-// Upstream: https://raw.githubusercontent.com/limbopro/Adblock4limbo/f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.js
+// Upstream: https://raw.githubusercontent.com/limbopro/Adblock4limbo/b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.js
 /**
  * Adblock4limbo - Web Ad Removal Script
  * Author: limbopro
@@ -14,7 +14,7 @@
  * QuantumultX Configuration:
  *
  * [rewrite_local]
- * ^https?:\/\/www\.example\.com(?!(.*(cdn-cgi|(\.(js|css|jpg|jpeg|png|webp|gif|zip|woff|woff2|m3u8|mp4|mov|m4v|avi|mkv|flv|rmvb|wmv|rm|asf|asx|mp3|json|ico|otf|ttf))))).* url script-response-body https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.js
+ * ^https?:\/\/www\.example\.com(?!(.*(cdn-cgi|(\.(js|css|jpg|jpeg|png|webp|gif|zip|woff|woff2|m3u8|mp4|mov|m4v|avi|mkv|flv|rmvb|wmv|rm|asf|asx|mp3|json|ico|otf|ttf))))).* url script-response-body https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.js
  *
  * [mitm]
  * hostname = www.example.com
@@ -32,7 +32,7 @@
  * ... (其他注释不变) ...
  */
 
-//const CSS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/CSS/Adblock4limbo.user.css";
+//const CSS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/CSS/Adblock4limbo.user.css";
 const privacyGate_style = `
 <head>
 <style id="privacy-gate">
@@ -65,9 +65,9 @@ const privacyGate_script = `
 `
 
 
-const JS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.user.js";
-const fc_JS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.function.js";
-const fd_JS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/elementBlocker.user.js";
+const JS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.user.js";
+const fc_JS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.function.js";
+const fd_JS_URL = "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/elementBlocker.user.js";
 
 // 基础注入内容
 // const TITLE_INJECTION_BASE = `<link rel="stylesheet" href="${CSS_URL}" type="text/css" />
@@ -197,9 +197,9 @@ function main() {
 
         // 检查域名是否有效（包含 .）
         if (domain && domain.includes('.')) {
-            const domainCSS_URL = `https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/CSS/${domain}.css`;
+            const domainCSS_URL = `https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/CSS/${domain}.css`;
             domainCSS_Injection = `<link rel="stylesheet" href="${domainCSS_URL}" type="text/css" />\n`;
-            const domainCSS_URLbyHand = `https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/CSS/limbopro.${domain}.css`;
+            const domainCSS_URLbyHand = `https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/CSS/limbopro.${domain}.css`;
             domainCSS_Injection_byHand = `<link rel="stylesheet" href="${domainCSS_URLbyHand}" type="text/css" />\n`;
             console.log(`[Adblock4limbo] Injecting domain-specific CSS: ${domainCSS_URL}`);
         } else if (hostname) {

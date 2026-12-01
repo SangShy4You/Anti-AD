@@ -4,19 +4,19 @@
       "bytes": 184976,
       "content_type": "application/javascript",
       "sha256": "bbaa692e479d072e9cb8f74bc15e598c23ff1e81e3ccde78b0e937fdeae1ff0d",
-      "url": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.function.js"
+      "url": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.function.js"
     },
     {
       "bytes": 265354,
       "content_type": "application/javascript",
       "sha256": "8e308eef601733a35dcec28a345e630e8e012db2d3c0ad62e8df6eb681007cb6",
-      "url": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.user.js"
+      "url": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.user.js"
     },
     {
       "bytes": 234244,
       "content_type": "application/javascript",
       "sha256": "40724b4e700f48f69e0bc2e553604b81d2e2ae84645b6acab5c8f17feb1af6cf",
-      "url": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/elementBlocker.user.js"
+      "url": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/elementBlocker.user.js"
     }
   ],
   "config_sha256": "76a2980c9de62542d574c0ddf89a080cb978a5f0c3f395ab3676eca5233e76c1",
@@ -1603,7 +1603,7 @@
           "url": "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/refs/heads/main/Rules/Advertising/AdReject.list"
         },
         {
-          "body_sha256": "1a4e725ea8c63f7b455f1b98d5e412f641f0d290f20dea5db23a0bcb1fc888c4",
+          "body_sha256": "2ea9f390326f6a017ed8745420c6abfcf08c63ad114fc9e9db9f1805d03e7b43",
           "duplicate_rules": 149,
           "excluded_rules": 0,
           "forced_policy": "reject",
@@ -3823,7 +3823,7 @@
     },
     "rules/quantumultx/ads.conf": {
       "bytes": 228847,
-      "sha256": "e0f71c4859d604de4513e559b773bd9ae5934d2ef4353ff74d119cd9f83f4a99"
+      "sha256": "fa40208d36d0b149017fee3900bb96c3b3ebe1781efe779f9240ed0201f422a0"
     },
     "rules/quantumultx/ads.list": {
       "bytes": 9370557,
@@ -3879,7 +3879,7 @@
     },
     "rules/quantumultx/scripts/limbo-web.js": {
       "bytes": 11339,
-      "sha256": "bf49ad6375cf4b8bad9559f3e75463f4267dd5842a5f74e6dffc310698394661"
+      "sha256": "3aee07a49bad642ac51d52fff6f757463d17367b259718de6841684f593971a7"
     },
     "rules/quantumultx/scripts/youtube-background.js": {
       "bytes": 133530,
@@ -5919,13 +5919,13 @@
     "Sliverkiss/QuantumultX@main": "89b9ae1c9e1554976464e6b56739fc80d390bdb1",
     "app2smile/rules@master": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
     "blackmatrix7/ios_rule_script@master": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-    "chxm1023/Rewrite@main": "8ff478d69644c02d50777d8aa581fb70a3f49ddd",
+    "chxm1023/Rewrite@main": "a2fb00504f864b5ceaa8eedd96a5f35ac25e2f4a",
     "ddgksf2013/Scripts@master": "203e38b7b8dd1082ececbd17de3aeb587ac2826c",
     "fmz200/wool_scripts@main": "d875bc946ed8a6a9606ef40d29bf55a7c8435e08",
     "ishowshu/qx@main": "3c0e28c497d531d4cac15e33dbcc0fba10e84510",
     "kokoryh/Script@master": "d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d",
-    "limbopro/Adblock4limbo@main": "f38fec9a7630b561c76932af053d24bd541372fe",
-    "zirawell/R-Store@main": "5bc9c10345dd037830a26f84d60414d71b24a291"
+    "limbopro/Adblock4limbo@main": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
+    "zirawell/R-Store@main": "d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d"
   },
   "rewrites": {
     "ads.conf": {
@@ -105944,8 +105944,8 @@
     },
     {
       "bytes": 3529,
-      "fetch_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/8ff478d69644c02d50777d8aa581fb70a3f49ddd/caiyuntianqi.js",
-      "pinned_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/8ff478d69644c02d50777d8aa581fb70a3f49ddd/caiyuntianqi.js",
+      "fetch_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/a2fb00504f864b5ceaa8eedd96a5f35ac25e2f4a/caiyuntianqi.js",
+      "pinned_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/a2fb00504f864b5ceaa8eedd96a5f35ac25e2f4a/caiyuntianqi.js",
       "sha256": "8cdbca5768d6c8cc0a206995bb9905e324c006bc23b5bfb09e6fc08b61c1e0a4",
       "url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/caiyuntianqi.js"
     },
@@ -106365,129 +106365,129 @@
       "browser_patch": {
         "body_script_tag_closed": true,
         "browser_assets": [
-          "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.user.js",
-          "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.function.js",
-          "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/Adguard/elementBlocker.user.js"
+          "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.user.js",
+          "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.function.js",
+          "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/elementBlocker.user.js"
         ],
-        "dynamic_css_base": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@f38fec9a7630b561c76932af053d24bd541372fe/CSS/",
+        "dynamic_css_base": "https://cdn.jsdelivr.net/gh/limbopro/Adblock4limbo@b19a10d3d39fd6ac936761ee32acedfb2fae4301/CSS/",
         "missing_optional_tags_removed": [
           "agent_JS_URL",
           "autoAdDetector_JS_URL"
         ],
         "scope": "Entry-point assets and original per-domain CSS use an immutable upstream CDN revision. Interactive UI assets inside upstream engines may still use original author endpoints.",
-        "upstream_commit": "f38fec9a7630b561c76932af053d24bd541372fe"
+        "upstream_commit": "b19a10d3d39fd6ac936761ee32acedfb2fae4301"
       },
       "bytes": 10997,
-      "fetch_url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.js",
+      "fetch_url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.js",
       "patch_applied": true,
-      "pinned_url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/f38fec9a7630b561c76932af053d24bd541372fe/Adguard/Adblock4limbo.js",
-      "published_sha256": "bf49ad6375cf4b8bad9559f3e75463f4267dd5842a5f74e6dffc310698394661",
+      "pinned_url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/b19a10d3d39fd6ac936761ee32acedfb2fae4301/Adguard/Adblock4limbo.js",
+      "published_sha256": "3aee07a49bad642ac51d52fff6f757463d17367b259718de6841684f593971a7",
       "published_url": "https://raw.githubusercontent.com/SangShy4You/Anti-AD/main/rules/quantumultx/scripts/limbo-web.js",
       "sha256": "57c39a847098d11a3185dd0f34edf0b2e1a48624c19d52a59109846cd51befc8",
       "url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adguard/Adblock4limbo.js"
     },
     {
       "bytes": 808,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/airchina.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/airchina.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/airchina.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/airchina.js",
       "sha256": "b3ad5ac0f6bd2a53b93aa5476cb97d7dcc386952ee1f7fae48f4a9ce98f1a2eb",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/airchina.js"
     },
     {
       "bytes": 604,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/alicdn.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/alicdn.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/alicdn.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/alicdn.js",
       "sha256": "e6ff8a29a82508abff43eab1e85c7d518002c6d810f5458d1b78a8219fc4cdcf",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/alicdn.js"
     },
     {
       "bytes": 2295,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/bilibiliManga.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/bilibiliManga.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/bilibiliManga.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/bilibiliManga.js",
       "sha256": "17035efc2c7b5d367a5f6e70ca2e0f7f23aa342c9edb3bf044587e5ee073f261",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/bilibiliManga.js"
     },
     {
       "bytes": 3262,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/ccblife.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/ccblife.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/ccblife.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/ccblife.js",
       "sha256": "d4017e1658d35309671deda236c0e0bcc560fa604796562d2b39fcc6f69b4958",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ccblife.js"
     },
     {
       "bytes": 1836,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/ddxq.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/ddxq.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/ddxq.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/ddxq.js",
       "sha256": "8ae52e7bccc43facf64dc9edaf8e6e1c1da564c6bbab242fb9e51a304e3a0b16",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/ddxq.js"
     },
     {
       "bytes": 2257,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/dianping.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/dianping.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/dianping.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/dianping.js",
       "sha256": "78971da6855858d1a6737872209cfc0aaaf7755fbe8da19f4115a03591820252",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/dianping.js"
     },
     {
       "bytes": 842,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/flyert.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/flyert.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/flyert.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/flyert.js",
       "sha256": "9f7b49651ad956ae5fd7a17ad120c486c4f228ae2f7cfab21fcb4fccedfe2d98",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/flyert.js"
     },
     {
       "bytes": 972,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/foliday.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/foliday.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/foliday.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/foliday.js",
       "sha256": "9e48b618be78330bbcd1d29e56bc5a407414d12a03a158a4d559f7857c74b976",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/foliday.js"
     },
     {
-      "bytes": 2846,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/freshippo.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/freshippo.js",
-      "sha256": "ac80d562be6f1892c831824c85eb06f2a44521c8a7e240bdac44ec01e736906c",
+      "bytes": 2852,
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/freshippo.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/freshippo.js",
+      "sha256": "97dad0a100688bb0cfa6cadec714e4962b5232e6cbbf75eab70d282318d17dee",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js"
     },
     {
       "bytes": 1044,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/mafengwo.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/mafengwo.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/mafengwo.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/mafengwo.js",
       "sha256": "9944c174ff0270e9b4cb9a0b8ebf8b40d1a9232b633d7fbee57c171eda6397ea",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mafengwo.js"
     },
     {
       "bytes": 738,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/mdb.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/mdb.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/mdb.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/mdb.js",
       "sha256": "f50cef7a5f3b3e3179f9c5a93f2ab937dd72d83ca4dc2c9e8a66937c38e3e9ab",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mdb.js"
     },
     {
       "bytes": 2092,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/qmai.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/qmai.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/qmai.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/qmai.js",
       "sha256": "b6823b14feaba4600fdc73438d91b35f1c5b166da3177b70da19dc97f850ce65",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js"
     },
     {
       "bytes": 2610,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/tuhu.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/tuhu.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/tuhu.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/tuhu.js",
       "sha256": "d4a8f475d9c24107644eadce1736e2d0db68974129809ca7f05c77e48abe4561",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/tuhu.js"
     },
     {
       "bytes": 739,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/usmile.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/usmile.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/usmile.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/usmile.js",
       "sha256": "afe656ce07d169fb9baf4d4484f77b0861341a88950fb64182cd30b45f70ce95",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/usmile.js"
     },
     {
       "bytes": 5966,
-      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/wechatApplet.js",
-      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/5bc9c10345dd037830a26f84d60414d71b24a291/Res/Scripts/AntiAd/wechatApplet.js",
+      "fetch_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/wechatApplet.js",
+      "pinned_url": "https://raw.githubusercontent.com/zirawell/R-Store/d0fa40f0aef66dc827fa8dd2d7d33c079fddd54d/Res/Scripts/AntiAd/wechatApplet.js",
       "sha256": "4e0a57585f4ce16bc2f655ec104d1b25d9d42864b78f3ca893b48e7c9e487bed",
       "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/wechatApplet.js"
     }
@@ -133040,7 +133040,7 @@
       "id": "03_filter",
       "license": "See THIRD_PARTY_NOTICES.md and licenses/",
       "name": "毒奶分流",
-      "sha256": "1a4e725ea8c63f7b455f1b98d5e412f641f0d290f20dea5db23a0bcb1fc888c4",
+      "sha256": "2ea9f390326f6a017ed8745420c6abfcf08c63ad114fc9e9db9f1805d03e7b43",
       "url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list"
     },
     {
@@ -133288,7 +133288,7 @@
       "id": "limbo_web",
       "license": "MIT",
       "name": "毒奶网页净化（作者 GitHub 版）",
-      "sha256": "049e699364bdcad75972faa9f0a82a73ddf32baf4a966041336f3577c1400c89",
+      "sha256": "45b92204a80859aa55a52b1c18829b92e07ecad932ac1a2ac8d34cbf84a59021",
       "url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.conf"
     },
     {
