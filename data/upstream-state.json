@@ -17,9 +17,9 @@
         "url": "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/refs/heads/main/Rules/Advertising/AdReject.list"
       },
       {
-        "bytes": 24070,
+        "bytes": 24071,
         "id": "03_filter",
-        "raw_sha256": "713705f9fdbb01236e3c658f96b6fb42f20ffb052979da5947d873bb4d36228b",
+        "raw_sha256": "89438d2cb157f725d4665e9110128411bf283408502e9dc9d0714a734aaa90c9",
         "url": "https://limbopro.com/Adblock4limbo.list"
       },
       {
