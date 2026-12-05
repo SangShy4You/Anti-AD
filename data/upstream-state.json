@@ -19,7 +19,7 @@
       {
         "bytes": 24071,
         "id": "03_filter",
-        "raw_sha256": "89438d2cb157f725d4665e9110128411bf283408502e9dc9d0714a734aaa90c9",
+        "raw_sha256": "ec2a98b71e3e0f0d429e374c5a307a8005823153590acc908cf64c735a61d8f0",
         "url": "https://limbopro.com/Adblock4limbo.list"
       },
       {
@@ -47,9 +47,9 @@
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Lan/Lan.list"
       },
       {
-        "bytes": 2030328,
+        "bytes": 2043338,
         "id": "08_filter",
-        "raw_sha256": "e88f3ff1d2a9d4e7182a305fe528f5dfafc79309825521d6a07e6533c3e902c8",
+        "raw_sha256": "213f8a66c06e34bab7d70d2e3709afc3674b66039aa94625e0f6e7785494faab",
         "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt"
       },
       {
@@ -103,10 +103,10 @@
     ]
   },
   "outputs": {
-    "data/report.json": "2534d3a03cde237e1b1e5dd1d4e6503f65b8c42cb3ce5592e2b9b43c6a44270b",
-    "rules/ads-domain.yaml": "21d4e0ed3083032cbba5c0722643b420b8221f2ad73b8538f73753d9c0e67541",
+    "data/report.json": "242db968b3e2a34964d00c7877a04203c62da6c48262b386ee8112f508995e11",
+    "rules/ads-domain.yaml": "b40211d176e098a3faaf19375b3eaf956118d3c064cd4b8a9fe2b759cea3fdb6",
     "rules/ads-ip.yaml": "fc61e24a981e1bf384a622f6917a1a4f494243a2d476faf2bf6f3970718ca0a3",
-    "rules/advanced-fragment.yaml": "ec79bed707b0a4257774b22ffab0345c6e020420b248e10291f88213da4200a8"
+    "rules/advanced-fragment.yaml": "65c34ee6526cbdaa08f036057c8be91b835376f67f64e53f990523535b9b0d58"
   },
   "schema_version": 1
 }
