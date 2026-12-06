@@ -1,5 +1,5 @@
 // Personal integration: Fix callback variable ReferenceError in market_card videoID extraction; retain upstream GPL-3.0 attribution.
-// Upstream: https://raw.githubusercontent.com/fmz200/wool_scripts/f6f86ba16216a1c0b58511e4ac52929076ccb90a/Scripts/zhihu/zhihu.js
+// Upstream: https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/zhihu/zhihu.js
 // 2026-01-19 20:50:00
 
 if (!$response.body) $done({});

@@ -1,5 +1,5 @@
 // Personal integration: Replace the unavailable upstream replacement picture with a maintained transparent PNG; keep the miniapp's original ad-response cleanup and GPL attribution.
-// Upstream: https://raw.githubusercontent.com/fmz200/wool_scripts/f6f86ba16216a1c0b58511e4ac52929076ccb90a/Scripts/cyys.js
+// Upstream: https://raw.githubusercontent.com/fmz200/wool_scripts/c8aed7e67d9f9e9359b6fe9409b11d53392e07fc/Scripts/cyys.js
 let obj=JSON.parse($response.body);
 delete obj.data.INDEX_SLOT_01;
 delete obj.data.INDEX_SLOT_02;
