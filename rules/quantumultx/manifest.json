@@ -23,7 +23,7 @@
   "data_dependencies": [
     {
       "bytes": 711,
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/hengdian.json",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/hengdian.json",
       "sha256": "38ddb4c372f1a221d5dc5a6af3066eb0ad4eebb8091d01053894f0939d9ecfc1",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/hengdian.json"
     }
@@ -39,8 +39,8 @@
           "value": "abbp1.space."
         }
       ],
-      "input_rules": 252790,
-      "output_rules": 252790,
+      "input_rules": 253930,
+      "output_rules": 253930,
       "partition_count": 6,
       "partitions": [
         {
@@ -88,20 +88,20 @@
           "first_source_line": 209559,
           "force_policy": "reject",
           "kind": "reject",
-          "last_source_line": 252452,
+          "last_source_line": 253592,
           "name": "去广告与防追踪·补充",
           "output": "ads-reject-extra.list",
           "policy_counts": {
-            "reject": 42888
+            "reject": 44028
           },
-          "rule_count": 42888,
-          "sha256": "2ea9b65d1a010126467d6168bd00f4044e2ea837d861cc14bda2cedef6c69c44"
+          "rule_count": 44028,
+          "sha256": "2340ead4cb6ecd9093628674e797ec1af9d6e2b8b878da838f924a95942246c3"
         },
         {
-          "first_source_line": 252455,
+          "first_source_line": 253595,
           "force_policy": null,
           "kind": "preserve",
-          "last_source_line": 252497,
+          "last_source_line": 253637,
           "name": "必要放行·微信",
           "output": "ads-allow-services.list",
           "policy_counts": {
@@ -111,10 +111,10 @@
           "sha256": "9db1e787ae695a831c15087abf3bc9544a225d27da64976e976070dab5e62007"
         },
         {
-          "first_source_line": 252500,
+          "first_source_line": 253640,
           "force_policy": "reject",
           "kind": "reject",
-          "last_source_line": 252832,
+          "last_source_line": 253972,
           "name": "去广告与防追踪·增强",
           "output": "ads-reject-supplement.list",
           "policy_counts": {
@@ -126,7 +126,7 @@
       ],
       "schema_version": 1,
       "source_body_reconstructed_exactly": true,
-      "source_sha256": "bd9cdf0babf1e5e7a2d2a49a3a06161c25775b827597b59b9e6e1765dfa13cdc"
+      "source_sha256": "8c833b13c69559a3e7c63f4e9baad26bb75658fa084c6d5dad050aff2de5930a"
     }
   },
   "filters": {
@@ -466,7 +466,7 @@
       "deduplication": "same kind, normalized value and identical qualifiers; first source wins",
       "disabled_sources": [],
       "domain_parent_child_compaction": false,
-      "duplicate_rules_removed": 226600,
+      "duplicate_rules_removed": 227966,
       "duplicate_samples": [
         {
           "kept_line": 10,
@@ -1270,7 +1270,7 @@
         }
       ],
       "duplicate_samples_limited_to": 100,
-      "input_rules": 479390,
+      "input_rules": 481896,
       "issues": [
         {
           "kind": "explicit-exclusion",
@@ -1519,43 +1519,43 @@
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:4940",
+          "location": "08_filter:5155",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".activate-sea.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:4941",
+          "location": "08_filter:5156",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".activate-sjc0.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:4942",
+          "location": "08_filter:5157",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".adobe-dns-2.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:4943",
+          "location": "08_filter:5158",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".adobe-dns-3.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:4944",
+          "location": "08_filter:5159",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".adobe-dns.adobe.com"
         },
         {
           "kind": "explicit-exclusion",
-          "location": "08_filter:4948",
+          "location": "08_filter:5163",
           "reason": "Software activation, registration or licensing endpoint is outside the personal ads-and-tracking scope; let the existing QX routing decide its connection.",
           "rule": ".practivate.adobe.com"
         }
       ],
-      "output_rules": 252790,
-      "output_sha256": "bd9cdf0babf1e5e7a2d2a49a3a06161c25775b827597b59b9e6e1765dfa13cdc",
+      "output_rules": 253930,
+      "output_sha256": "8c833b13c69559a3e7c63f4e9baad26bb75658fa084c6d5dad050aff2de5930a",
       "schema_version": 1,
       "sources": [
         {
@@ -1658,24 +1658,24 @@
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Lan/Lan.list"
         },
         {
-          "body_sha256": "213f8a66c06e34bab7d70d2e3709afc3674b66039aa94625e0f6e7785494faab",
-          "duplicate_rules": 71793,
+          "body_sha256": "5750f6dd66155c8728b72038c3ab7428449ff8f6c5bd0984addcc89e0fbf800a",
+          "duplicate_rules": 71905,
           "excluded_rules": 6,
           "forced_policy": "reject",
           "id": "08_filter",
-          "input_rules": 101194,
-          "kept_rules": 29401,
+          "input_rules": 102447,
+          "kept_rules": 30542,
           "name": "广告终结者@anti-ad",
           "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt"
         },
         {
           "body_sha256": "2791fc2b3c4cf242caaa3e27f0393ea908aa82baa0b54b62c0ed2f4ec2d68198",
-          "duplicate_rules": 35258,
+          "duplicate_rules": 35259,
           "excluded_rules": 0,
           "forced_policy": "reject",
           "id": "09_filter",
           "input_rules": 39936,
-          "kept_rules": 4678,
+          "kept_rules": 4677,
           "name": "隐私保护@blackmatrix7",
           "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Privacy/Privacy.list"
         },
@@ -1746,12 +1746,12 @@
           "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list"
         },
         {
-          "body_sha256": "fd211050a17fc649fa3b11d6b5de54fed05fc8cc28cdc2ed413fb331e88e6bfe",
-          "duplicate_rules": 101194,
+          "body_sha256": "7d5595e2ed75a633d26f885169bdc88380d91e81bf65f5b4030eeb15883fe75f",
+          "duplicate_rules": 102447,
           "excluded_rules": 0,
           "forced_policy": "reject",
           "id": "antiad_current",
-          "input_rules": 101200,
+          "input_rules": 102453,
           "kept_rules": 6,
           "name": "anti-AD 当前原生QX版",
           "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt"
@@ -1782,7 +1782,7 @@
       "type_counts": {
         "host": 95662,
         "host-keyword": 168,
-        "host-suffix": 156702,
+        "host-suffix": 157842,
         "ip-asn": 1,
         "ip-cidr": 248,
         "ip6-cidr": 5,
@@ -3810,8 +3810,8 @@
       "sha256": "9db1e787ae695a831c15087abf3bc9544a225d27da64976e976070dab5e62007"
     },
     "rules/quantumultx/ads-reject-extra.list": {
-      "bytes": 1759059,
-      "sha256": "2ea9b65d1a010126467d6168bd00f4044e2ea837d861cc14bda2cedef6c69c44"
+      "bytes": 1803672,
+      "sha256": "2340ead4cb6ecd9093628674e797ec1af9d6e2b8b878da838f924a95942246c3"
     },
     "rules/quantumultx/ads-reject-main.list": {
       "bytes": 7628811,
@@ -3823,11 +3823,11 @@
     },
     "rules/quantumultx/ads.conf": {
       "bytes": 228847,
-      "sha256": "0c58569a3dcd405eac480118027c3f8a9053d6a96208f870a0aae635927d6dac"
+      "sha256": "596933260c63efedc27f63bd20cddcbd3820c10ac128eff161b00f5ce2041ec7"
     },
     "rules/quantumultx/ads.list": {
-      "bytes": 9415398,
-      "sha256": "bd9cdf0babf1e5e7a2d2a49a3a06161c25775b827597b59b9e6e1765dfa13cdc"
+      "bytes": 9460011,
+      "sha256": "8c833b13c69559a3e7c63f4e9baad26bb75658fa084c6d5dad050aff2de5930a"
     },
     "rules/quantumultx/assets/transparent.png": {
       "bytes": 68,
@@ -3843,7 +3843,7 @@
     },
     "rules/quantumultx/miniapps.conf": {
       "bytes": 12542,
-      "sha256": "b6294de40afeee8eda39d31290872fdf6fd69ccf733592922e9770f87e3e51b8"
+      "sha256": "4dabd2d58a02d05556a6800f1a79972c9e3f45ef8617593dc66e9b7f10dfd4e2"
     },
     "rules/quantumultx/mixed-web.conf": {
       "bytes": 278,
@@ -3875,7 +3875,7 @@
     },
     "rules/quantumultx/scripts/cyys.js": {
       "bytes": 664,
-      "sha256": "cb5848914c1c5d2e6663d9460e1a638b08eca45398513689ce170293eec54aab"
+      "sha256": "227d1b3731e8915c7f978d1088bc5f5b87b0afb7c871ac54a359dc5abd8a28d3"
     },
     "rules/quantumultx/scripts/limbo-web.js": {
       "bytes": 11339,
@@ -3887,7 +3887,7 @@
     },
     "rules/quantumultx/scripts/zhihu.js": {
       "bytes": 7620,
-      "sha256": "25c5a6faceba7d74c9b4c588ba53f3a78c237963a71985fa7247338f5c531960"
+      "sha256": "3f610579b5144e695a5f9ae7dbedb6e6e33c2807522400f78d81d99f286a48d4"
     },
     "rules/quantumultx/service-apple.list": {
       "bytes": 1005,
@@ -5921,7 +5921,7 @@
     "blackmatrix7/ios_rule_script@master": "0b6897dc17e0c513d25449c935a9694818e32f0c",
     "chxm1023/Rewrite@main": "b6ba6e8ce7603669e48f5ffe2e81cea000eb3dbf",
     "ddgksf2013/Scripts@master": "203e38b7b8dd1082ececbd17de3aeb587ac2826c",
-    "fmz200/wool_scripts@main": "67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f",
+    "fmz200/wool_scripts@main": "334390b79f16ca8d11c0086128190acfdec4838c",
     "ishowshu/qx@main": "22455a93cdd536e039c6fa7dc6d66301fea2d1a2",
     "kokoryh/Script@master": "d8afcfab97fbfb3d017cfdc759ac7c9c8d784b0d",
     "limbopro/Adblock4limbo@main": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
@@ -105840,8 +105840,8 @@
     },
     {
       "bytes": 28643,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/xiaohongshu/xiaohongshu.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/xiaohongshu/xiaohongshu.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/xiaohongshu/xiaohongshu.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/xiaohongshu/xiaohongshu.js",
       "sha256": "318d89bce1117edb26a93b383804e195649ec4674a04efa9e3ddb4ef7f34b498",
       "url": "https://github.com/fmz200/wool_scripts/raw/main/Scripts/xiaohongshu/xiaohongshu.js"
     },
@@ -105958,392 +105958,392 @@
     },
     {
       "bytes": 536,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/51card.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/51card.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/51card.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/51card.js",
       "sha256": "5f3708e56c28a2e7fec50f90f8b6768ed0e6b3d7b354bef0e32fd21f7a57a6c2",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/51card.js"
     },
     {
       "bytes": 360,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/555Ad.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/555Ad.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/555Ad.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/555Ad.js",
       "sha256": "9d8d59fe3cbd5bdeffe80c580fa210a94432bfedc6cb5e018feda761dcbcf681",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/555Ad.js"
     },
     {
       "bytes": 100,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/FamilyMart.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/FamilyMart.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/FamilyMart.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/FamilyMart.js",
       "sha256": "6094e9b067da8365aa67f86bddb256da5110e2192b6291b7bef2c9ed994d61b7",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/FamilyMart.js"
     },
     {
       "bytes": 1799,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/PupuSplashAds.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/PupuSplashAds.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/PupuSplashAds.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/PupuSplashAds.js",
       "sha256": "187189b01bd11dbd3fa992428facf680e73f26e5267cfe45dc24f53b788d9215",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js"
     },
     {
       "bytes": 267,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/QuDa.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/QuDa.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/QuDa.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/QuDa.js",
       "sha256": "a388141caa03a22decbe518fbdd670c806f0893a540daed142c9b0ba37636bd3",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js"
     },
     {
       "bytes": 91,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/T3.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/T3.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/T3.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/T3.js",
       "sha256": "ab1ca9af4dd9b294f585335856de51d6df2b61c31d9a3d1982a5b091355da25a",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/T3.js"
     },
     {
       "bytes": 1105,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/adrive/adrive.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/adrive/adrive.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/adrive/adrive.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/adrive/adrive.js",
       "sha256": "9d31582028a31ea605e69d09aa9e33949e57050006a8e0f3deb79b1c89933acd",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js"
     },
     {
       "bytes": 89,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/alittle-tea.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/alittle-tea.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/alittle-tea.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/alittle-tea.js",
       "sha256": "3a269e88d2d53b29f0e5567261298fdf79de2cfccc76e5c19a746a6cfb14667c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/alittle-tea.js"
     },
     {
       "bytes": 601,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/applet.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/applet.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/applet.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/applet.js",
       "sha256": "7bc20d06caec86eeb2f70ba817efe7341091ceba4dbdfb7a64dbe881e3fc04b3",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/applet.js"
     },
     {
       "bytes": 80326,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/baidumap.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/baidumap.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/baidumap.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/baidumap.js",
       "sha256": "26b1b805a73f0c4992e4b92025e09e5e3df18dd99f761ff690df925a323ad694",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js"
     },
     {
       "bytes": 246,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/blued.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/blued.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/blued.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/blued.js",
       "sha256": "5b39cca2a3debe6a73083f7781b6b0eb47d91755f597169db34109db3813a172",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/blued.js"
     },
     {
       "bytes": 956,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/bohe/bohe_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/bohe/bohe_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/bohe/bohe_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/bohe/bohe_ads.js",
       "sha256": "493534355c02be962e06a75ad7eb51b1918c5c347122f40663ae9bc39a64cc1e",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/bohe/bohe_ads.js"
     },
     {
       "bytes": 4973,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cainiao/cainiao.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cainiao/cainiao.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cainiao/cainiao.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cainiao/cainiao.js",
       "sha256": "76fe899db1e045aaff2d71d6ff3c58cb665bac52a5996ff20e56079a02a6451c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cainiao/cainiao.js"
     },
     {
       "bytes": 1710,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/caixin/caixinAd.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/caixin/caixinAd.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/caixin/caixinAd.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/caixin/caixinAd.js",
       "sha256": "0366e7eb1ffc341c472304e526f93bf6104a1cda668c85f50e8798fe0f035e4d",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/caixin/caixinAd.js"
     },
     {
       "bytes": 408,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cmschina/cmschina.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cmschina/cmschina.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cmschina/cmschina.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cmschina/cmschina.js",
       "sha256": "0d65a79b61b6ef85c88110538e21ca4f5aafe9b7acc6c3272b17ef7361c2c8b6",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cmschina/cmschina.js"
     },
     {
       "bytes": 31606,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cnftp.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cnftp.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cnftp.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cnftp.js",
       "sha256": "4a95ce816c3e0bbaddf99e76c0f4b5ae3adb74318b9509e24ace40b675f11954",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cnftp.js"
     },
     {
       "bytes": 146,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/coco.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/coco.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/coco.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/coco.js",
       "sha256": "08131003ab558a9bf2fc90a8e386bf380d2206c1cfe494b65f252c9b06594d1a",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/coco.js"
     },
     {
       "bytes": 2473,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/coolapk.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/coolapk.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/coolapk.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/coolapk.js",
       "sha256": "58002f35b6ed5dbcb277e4571f231cc5491d9cd2d04f72ad9c63d4b35b15c003",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/coolapk.js"
     },
     {
       "bytes": 320,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cyys.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cyys.js",
       "patch_applied": true,
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/cyys.js",
-      "published_sha256": "cb5848914c1c5d2e6663d9460e1a638b08eca45398513689ce170293eec54aab",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/cyys.js",
+      "published_sha256": "227d1b3731e8915c7f978d1088bc5f5b87b0afb7c871ac54a359dc5abd8a28d3",
       "published_url": "https://raw.githubusercontent.com/SangShy4You/Anti-AD/main/rules/quantumultx/scripts/cyys.js",
       "sha256": "973b95271778e9684a447537a61dc49558c5925887741ed329018167c48cf31c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/cyys.js"
     },
     {
       "bytes": 1137,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/dianyinglieshou.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/dianyinglieshou.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/dianyinglieshou.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/dianyinglieshou.js",
       "sha256": "50926e7d5f53278d37e0dc2d66b8159a1813537708c88b231159cfa2b201f198",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/dianyinglieshou.js"
     },
     {
       "bytes": 2745,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/didi/didiAds.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/didi/didiAds.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/didi/didiAds.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/didi/didiAds.js",
       "sha256": "c4f17a8ca8b27e15b7332460c83b5ba19aeded4c21e8f31beff8cefc54425ab7",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/didi/didiAds.js"
     },
     {
       "bytes": 196,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/ems.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/ems.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/ems.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/ems.js",
       "sha256": "2208e4945d8781e5bc9d20a436fc141629a7e4dc9fd516f9fe917196010cf5bc",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ems.js"
     },
     {
       "bytes": 826,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/fenbi.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/fenbi.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/fenbi.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/fenbi.js",
       "sha256": "bc6eff20278e7244bb5d11fd8698aa4195471f0df3cc68a28c598b8f60c232d5",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/fenbi.js"
     },
     {
       "bytes": 488,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/fly.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/fly.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/fly.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/fly.js",
       "sha256": "9642b1436e2ad10a35cb40ba33b8b1b5c72047a8d1bdfaaa87600cf3d6c1cd41",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/fly.js"
     },
     {
       "bytes": 147,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/heytea.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/heytea.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/heytea.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/heytea.js",
       "sha256": "e79df79a60f3ccbdde66518c8b6623241bd0400bcc8392ed26895240659f083a",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/heytea.js"
     },
     {
       "bytes": 322,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/huifutianxia_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/huifutianxia_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/huifutianxia_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/huifutianxia_ads.js",
       "sha256": "5a97f31585d436c36413301a16b4862f62481923caf63f44b1e39eb3b7d1b11f",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/huifutianxia_ads.js"
     },
     {
       "bytes": 1311,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/ithome/ithome.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/ithome/ithome.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/ithome/ithome.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/ithome/ithome.js",
       "sha256": "afa7249bf854abe582d6c6b73e0297d24a8ee2221db0982c8cb4ce90bb0d4872",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ithome/ithome.js"
     },
     {
       "bytes": 259,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/jabi.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/jabi.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/jabi.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/jabi.js",
       "sha256": "6c2f5a8a94b49008b659dea12f80a997f01242f05f37e7c023b44b20cd835c0c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jabi.js"
     },
     {
       "bytes": 10303,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/jingdong/jingdong.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/jingdong/jingdong.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/jingdong/jingdong.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/jingdong/jingdong.js",
       "sha256": "3e7cc975f8985a4d2dbdbdefc405d0e3e6c9c07bf3c5361da1ecae206b6c04a1",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingdong/jingdong.js"
     },
     {
       "bytes": 285,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/jingxiAd.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/jingxiAd.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/jingxiAd.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/jingxiAd.js",
       "sha256": "aa125c2689fba2cdd3ff1eb5aeb9e43bde2b1abab546cfcafdb67bd647d47b94",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/jingxiAd.js"
     },
     {
       "bytes": 12394,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/keep.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/keep.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/keep.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/keep.js",
       "sha256": "4efaba25017ff63e2e39e7fa55fac425e38262576bb31fe487b98ce5fce37f92",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/keep.js"
     },
     {
       "bytes": 1170,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/kff.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/kff.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/kff.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/kff.js",
       "sha256": "ea82f129b33ecfa2adaf47001901ccb07eeaab53962864c76cdca092813951c1",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/kff.js"
     },
     {
       "bytes": 1847,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/lawson.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/lawson.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/lawson.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/lawson.js",
       "sha256": "ebf5ba4051ffeca870f3f0a15e6c9042649931c8d2b267e3bb51ef0545e3fb93",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lawson.js"
     },
     {
       "bytes": 869,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/lvtusuishenting/ltsst-ad.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/lvtusuishenting/ltsst-ad.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/lvtusuishenting/ltsst-ad.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/lvtusuishenting/ltsst-ad.js",
       "sha256": "d056e2f2ecb0a48ce09e324e7c5296b8e4fe54b0fbad0c68173bbd7717f3da49",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/lvtusuishenting/ltsst-ad.js"
     },
     {
       "bytes": 861,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/maimai/maimai_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/maimai/maimai_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/maimai/maimai_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/maimai/maimai_ads.js",
       "sha256": "cdd9424de68aa4aad03ba5fda672ccf5e3d3344ee3886e72848bfb7b30977c28",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/maimai/maimai_ads.js"
     },
     {
       "bytes": 13949,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/meiyou/meiyou_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/meiyou/meiyou_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/meiyou/meiyou_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/meiyou/meiyou_ads.js",
       "sha256": "5bfa31920f176ec0a992d6dfd3ee68d3ea3e416597f87af622665fe6b8cb626a",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/meiyou/meiyou_ads.js"
     },
     {
       "bytes": 88,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/ming.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/ming.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/ming.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/ming.js",
       "sha256": "3880e62638f5d9ac9b4729fb44cb881ad9b6c0ee88cf1bada0e7f3bef6b396a4",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/ming.js"
     },
     {
       "bytes": 7652,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/myBlockAds.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/myBlockAds.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/myBlockAds.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/myBlockAds.js",
       "sha256": "4cf62100424886068a5470daecec319e93ccd034c647d79a9daaa72bbbc341bb",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/myBlockAds.js"
     },
     {
       "bytes": 609,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/picc/picc_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/picc/picc_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/picc/picc_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/picc/picc_ads.js",
       "sha256": "07e5fa66a0efe225b0dae2beaab83a9f1f9ad4dd6d3748d571156db8e324300c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/picc/picc_ads.js"
     },
     {
       "bytes": 107,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/qingju.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/qingju.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/qingju.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/qingju.js",
       "sha256": "122b32e793476983ae7315b4b7411d2abdd3cf71a11a8ee4018b1ed6a98e0784",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/qingju.js"
     },
     {
       "bytes": 14279,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/quark.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/quark.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/quark.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/quark.js",
       "sha256": "a80632f4308d8971f2ee1b42cb1b2c3b72c90ec5619ed33849fcc0fcbf0f1bcc",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/quark.js"
     },
     {
       "bytes": 742,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/reddit.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/reddit.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/reddit.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/reddit.js",
       "sha256": "3178f057b758e8e5fa20477c8abde707fa367482f63553be833773dd33aec3ed",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/reddit.js"
     },
     {
       "bytes": 3220,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/smzdm/Smzdm.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/smzdm/Smzdm.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/smzdm/Smzdm.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/smzdm/Smzdm.js",
       "sha256": "611b9fa8cb1022622d1df9a2952b0f0fa1a001069b5666cce7e09b87dbec8dff",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/Smzdm.js"
     },
     {
       "bytes": 1210,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/smzdm/smzdm_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/smzdm/smzdm_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/smzdm/smzdm_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/smzdm/smzdm_ads.js",
       "sha256": "8e8b27474b277b334b1b37b14b412330485140b0df1cb77112f66fa043c550db",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/smzdm/smzdm_ads.js"
     },
     {
       "bytes": 220,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/soda.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/soda.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/soda.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/soda.js",
       "sha256": "a252569a8ff6317abedd2714fb4932d631cc07ce857a403aa88a83818661b78e",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soda.js"
     },
     {
       "bytes": 353,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/template/req_replace_body.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/template/req_replace_body.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/template/req_replace_body.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/template/req_replace_body.js",
       "sha256": "90adc7374f0c9a62b25bbea2027570e2c08002130bca22d909607fcfca642c70",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/req_replace_body.js"
     },
     {
       "bytes": 215,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/umetrip/umetrip_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/umetrip/umetrip_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/umetrip/umetrip_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/umetrip/umetrip_ads.js",
       "sha256": "7a0f7976a4b8f47649684cc382832e425610e924e0fdc11ea2e06b1ebd2cbacf",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/umetrip/umetrip_ads.js"
     },
     {
       "bytes": 90,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/watsons.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/watsons.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/watsons.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/watsons.js",
       "sha256": "20eb0dcaeb258ced382d3cff90378f1286b8622199e34f31e76d1561226c3882",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/watsons.js"
     },
     {
       "bytes": 340,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/xiaotucc.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/xiaotucc.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/xiaotucc.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/xiaotucc.js",
       "sha256": "197bc64c8ddf1188d1b876d7b980d5708a0bdb79a01be51a9f3b14adc936cc9d",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/xiaotucc.js"
     },
     {
       "bytes": 1202,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/youdao/dict-youdao-ad.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/youdao/dict-youdao-ad.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/youdao/dict-youdao-ad.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/youdao/dict-youdao-ad.js",
       "sha256": "07261d8faf3a9dd0591477679935b3a44fc1b044ed5ca849e01b04cc889f4c0c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js"
     },
     {
       "bytes": 134,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/yx.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/yx.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/yx.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/yx.js",
       "sha256": "7a85dc4dabb4c048a2c9231c17580df96d94c478479a54e3be33346c64e7d6ec",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/yx.js"
     },
     {
       "bytes": 688,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/zhangshanggongjiao.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/zhangshanggongjiao.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/zhangshanggongjiao.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/zhangshanggongjiao.js",
       "sha256": "ee4e5a1ee5ce0817e0787578f7dd47874c65e9bd02bfda4b27527d4f6d59a44c",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhangshanggongjiao.js"
     },
     {
       "bytes": 7358,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/zhihu/zhihu.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/zhihu/zhihu.js",
       "patch_applied": true,
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/zhihu/zhihu.js",
-      "published_sha256": "25c5a6faceba7d74c9b4c588ba53f3a78c237963a71985fa7247338f5c531960",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/zhihu/zhihu.js",
+      "published_sha256": "3f610579b5144e695a5f9ae7dbedb6e6e33c2807522400f78d81d99f286a48d4",
       "published_url": "https://raw.githubusercontent.com/SangShy4You/Anti-AD/main/rules/quantumultx/scripts/zhihu.js",
       "sha256": "544fd88207b9d7005bb5cf427a1994028f91a95a65fde3db72a501983bff99f4",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhihu/zhihu.js"
     },
     {
       "bytes": 1020,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/zhuanzhuan/zhuanzhuan.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/zhuanzhuan/zhuanzhuan.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/zhuanzhuan/zhuanzhuan.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/zhuanzhuan/zhuanzhuan.js",
       "sha256": "b8498e51290e0d0e83018d216b9cf44d602cef5392c39a509ca576c06937efaf",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/zhuanzhuan/zhuanzhuan.js"
     },
     {
       "bytes": 13377,
-      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/miguvideo/miguvideo_ads.js",
-      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/67e4ead7fba4ef0b1be9ba4bc9339f065a56da3f/Scripts/miguvideo/miguvideo_ads.js",
+      "fetch_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/miguvideo/miguvideo_ads.js",
+      "pinned_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/Scripts/miguvideo/miguvideo_ads.js",
       "sha256": "869200a4759c7a9f3f89359fb36275121b0de0ae9772c5f0ce9765a5fcbec999",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/refs/heads/main/Scripts/miguvideo/miguvideo_ads.js"
     },
@@ -133076,11 +133076,11 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Lan/Lan.list"
     },
     {
-      "bytes": 2043338,
+      "bytes": 2066950,
       "id": "08_filter",
       "license": "See THIRD_PARTY_NOTICES.md and licenses/",
       "name": "广告终结者@anti-ad",
-      "sha256": "213f8a66c06e34bab7d70d2e3709afc3674b66039aa94625e0f6e7785494faab",
+      "sha256": "5750f6dd66155c8728b72038c3ab7428449ff8f6c5bd0984addcc89e0fbf800a",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt"
     },
     {
@@ -133140,11 +133140,11 @@
       "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list"
     },
     {
-      "bytes": 3864887,
+      "bytes": 3911053,
       "id": "antiad_current",
       "license": "MIT",
       "name": "anti-AD 当前原生QX版",
-      "sha256": "fd211050a17fc649fa3b11d6b5de54fed05fc8cc28cdc2ed413fb331e88e6bfe",
+      "sha256": "7d5595e2ed75a633d26f885169bdc88380d91e81bf65f5b4030eeb15883fe75f",
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-quanx.txt"
     },
     {
