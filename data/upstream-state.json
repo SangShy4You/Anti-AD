@@ -19,7 +19,7 @@
       {
         "bytes": 24071,
         "id": "03_filter",
-        "raw_sha256": "d67505dd11c13bde006a384a0d6cb1dfe256d3348807dbcecf8ad37cb9868763",
+        "raw_sha256": "3a06c19d0e0fcca45fdf297c29703ef6b4bd65087558c6a4589e2f07c4ebd683",
         "url": "https://limbopro.com/Adblock4limbo.list"
       },
       {
@@ -95,15 +95,15 @@
         "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Extra/Reject/Tracking.list"
       },
       {
-        "bytes": 356981,
+        "bytes": 356851,
         "id": "26_rewrite_domains",
-        "raw_sha256": "199c590a6cfa54b7f68b8468fb10bad7168bbd4499fe70e0bb64544429a5e34a",
+        "raw_sha256": "0ef00921daa54903da75783d0b697f6287819606414b1f2b309006bc11a7a8c0",
         "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet"
       }
     ]
   },
   "outputs": {
-    "data/report.json": "6aeaf430dc50615f0c76501be062dc8242fcdcc2556fa894807445e66a8211d2",
+    "data/report.json": "6d80c3d68f5bffd32d660c82aa37397b69e554b7024acb665734eaf1ba61b3e4",
     "rules/ads-domain.yaml": "a5a8c79f020db519b2d1cb927f4c35635fdc3c9c402e4ac38915316f5107cd1f",
     "rules/ads-ip.yaml": "fc61e24a981e1bf384a622f6917a1a4f494243a2d476faf2bf6f3970718ca0a3",
     "rules/advanced-fragment.yaml": "7bafb5142c017f078304ffd00440dec3e19735f21af3342c252b3f3f867be482"
