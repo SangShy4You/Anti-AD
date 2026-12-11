@@ -15,11 +15,11 @@
   "counts": {
     "advanced_only_rule_rows": 138,
     "advanced_stages": 6,
-    "distinct_reject_domain_patterns": 253096,
+    "distinct_reject_domain_patterns": 254132,
     "issues": 5,
-    "source_local_unique_reject_domain_rows": 377931,
-    "source_local_unique_rules": 378796,
-    "ui_domain_patterns": 200864,
+    "source_local_unique_reject_domain_rows": 379007,
+    "source_local_unique_rules": 379872,
+    "ui_domain_patterns": 201897,
     "ui_ip_prefixes": 221
   },
   "issues": [
@@ -155,10 +155,10 @@
       "id": "08_filter",
       "policy": "REJECT",
       "role": "block",
-      "rules": 102453,
+      "rules": 103529,
       "status": "compiled",
       "types": {
-        "DOMAIN-SUFFIX": 102453
+        "DOMAIN-SUFFIX": 103529
       }
     },
     {
