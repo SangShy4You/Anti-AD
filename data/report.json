@@ -262,7 +262,7 @@
             "domain_pattern": "api.htp.ad-scope.com.cn",
             "evidence": [
               {
-                "line": 1475,
+                "line": 1468,
                 "rule": "^https?:\\/\\/api\\.htp\\.ad-scope\\.com\\.cn.* url reject"
               }
             ],
@@ -273,7 +273,7 @@
             "domain_pattern": "sdk1xyajs.data.kuiniuca.com",
             "evidence": [
               {
-                "line": 3065,
+                "line": 3575,
                 "rule": "^https?:\\/\\/sdk1xyajs\\.data\\.kuiniuca\\.com url reject"
               }
             ],
@@ -284,7 +284,7 @@
             "domain_pattern": "stat.peopleapp.com",
             "evidence": [
               {
-                "line": 3912,
+                "line": 4432,
                 "rule": "^https?:\\/\\/stat\\.peopleapp\\.com\\/ url reject"
               }
             ],
@@ -295,7 +295,7 @@
             "domain_pattern": "adapi.izuiyou.com",
             "evidence": [
               {
-                "line": 6993,
+                "line": 7627,
                 "rule": "^https?:\\/\\/adapi\\.izuiyou\\.com\\/ url reject"
               }
             ],
@@ -306,7 +306,7 @@
             "domain_pattern": ".kingsoft-office-service.com",
             "evidence": [
               {
-                "line": 2448,
+                "line": 2951,
                 "rule": "^https?:\\/\\/.+?\\.kingsoft-office-service\\.com url reject"
               }
             ],
@@ -317,7 +317,7 @@
             "domain_pattern": ".pglstatp-toutiao.com",
             "evidence": [
               {
-                "line": 4136,
+                "line": 4656,
                 "rule": "^https?:\\/\\/.+\\.pglstatp-toutiao\\.com url reject"
               }
             ],
