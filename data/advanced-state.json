@@ -6,7 +6,7 @@
   },
   "generator_sha256": "440f3442775654f671c780e51d2599459c08f64cedaed3eb12a040a102a8e453",
   "inputs": {
-    "rules/advanced-fragment.yaml": "7516de838e6db0dafb1b25bf4b7bdc948fa03375de8c8a03f74579c8ed79fa3c"
+    "rules/advanced-fragment.yaml": "89ebc513e7df541930d7915f9229622e493682cd7a15887556f7765921da1ccb"
   },
   "limitations": [
     "Allow matches return to airport main routing; original QX forced global-acceleration/DIRECT exits are intentionally not reproduced.",
@@ -52,7 +52,7 @@
     {
       "behavior": "domain",
       "mrs_path": "rules/advanced/stage-04-domain.mrs",
-      "rule_count": 108094,
+      "rule_count": 108941,
       "yaml_path": "rules/advanced/stage-04-domain.yaml"
     },
     {
@@ -89,7 +89,7 @@
     "rules/advanced/stage-02-extra.txt": "9abb6df4122bdf3c49d6a554f797086fcc5c843ade132e30110e2ab32b2445f4",
     "rules/advanced/stage-03-domain.yaml": "1caa4296c50c3fcb392e24b3733fdde2e7d8faa3dd909c50af06da5b917eea8c",
     "rules/advanced/stage-03-ip.yaml": "8158d91d18c963b6d42a45ad657d618706ba9c334fb5f54f27d809ab9ae227e1",
-    "rules/advanced/stage-04-domain.yaml": "7f03703baa49786859ac4b46841843623616ebcd08dce9aa1e160eacd5601d36",
+    "rules/advanced/stage-04-domain.yaml": "10691a453990f531773e42e3554ed0bc3b483b0246d81e8efb0019ccdeb3ebe2",
     "rules/advanced/stage-04-extra.txt": "f7911d447f503b26093c954d8ed1cdea230abc0ae336a768dfda14b7c4a2415f",
     "rules/advanced/stage-04-ip.yaml": "8362c1cc64d29b312463e678609e68b8753bfde954309fc55f021f22431b9e77",
     "rules/advanced/stage-05-domain.yaml": "8cbea6a1e746e40a6dc816ed4298452ff9ccfc38deeca69fa4df939bd15dbfc0",
@@ -136,7 +136,7 @@
     },
     {
       "action": "REJECT",
-      "classical_rows": 119001,
+      "classical_rows": 119850,
       "extra_rows": 9,
       "original_policy": "REJECT",
       "providers_in_order": [
